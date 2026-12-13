@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 495" role="img" aria-labelledby="title desc">
+<title id="title">Checkpoint: package blocked</title>
+<desc id="desc">A package is scanned at a gate by an inspector robot before entering the repository, with a proof card recording the result.</desc>
+<rect width="880" height="495" fill="#050607"/>
+<clipPath id="sky"><rect width="880" height="432"/></clipPath>
+<g clip-path="url(#sky)">
+<circle cx="440" cy="258" r="216" fill="#0D221A" opacity=".55"/>
+<circle cx="440" cy="258" r="146" fill="#0D221A" opacity=".5"/>
+</g>
+<g id="ambient"><circle cx="96" cy="70" r="2.2" fill="#5A6672" opacity="0.8"/><circle cx="168" cy="44" r="1.6" fill="#5A6672" opacity="0.6"/><circle cx="262" cy="84" r="1.8" fill="#5A6672" opacity="0.5"/><circle cx="612" cy="52" r="1.8" fill="#5A6672" opacity="0.6"/><circle cx="806" cy="66" r="2.2" fill="#5A6672" opacity="0.8"/><circle cx="758" cy="118" r="1.5" fill="#5A6672" opacity="0.5"/><circle cx="52" cy="150" r="1.6" fill="#5A6672" opacity="0.5"/><circle cx="836" cy="210" r="1.7" fill="#5A6672" opacity="0.45"/><circle cx="330" cy="48" r="1.5" fill="#5A6672" opacity="0.45"/><circle cx="540" cy="70" r="1.6" fill="#5A6672" opacity="0.5"/></g>
+<g id="backdrop-panel">
+  <rect x="62" y="118" width="158" height="112" rx="14" fill="#12171C"/>
+  <circle cx="84" cy="138" r="4" fill="#3A454F"/>
+  <circle cx="100" cy="138" r="4" fill="#3A454F"/>
+  <circle cx="116" cy="138" r="4" fill="#34D59A" opacity=".7"/>
+  <rect x="82" y="160" width="86" height="9" rx="4.5" fill="#2A333C"/>
+  <rect x="98" y="180" width="104" height="9" rx="4.5" fill="#2A333C"/>
+  <rect x="98" y="200" width="58" height="9" rx="4.5" fill="#34D59A" opacity=".45"/>
+</g>
+<g id="incoming-path">
+  <path d="M48 356 C 104 356, 120 318, 180 324" fill="none" stroke="#3A454F"
+    stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>
+  <circle cx="48" cy="356" r="6" fill="#050607" stroke="#3A454F" stroke-width="3"/>
+  <circle cx="180" cy="324" r="6" fill="#050607" stroke="#34D59A" stroke-width="3"/>
+</g>
+<g id="ground">
+  <ellipse cx="440" cy="430" rx="336" ry="27" fill="#0C1013"/>
+  <path d="M176 398 H704 L728 428 Q730 438 718 438 H162 Q150 438 152 428 Z" fill="#161D23"/>
+  <circle cx="250" cy="414" r="2" fill="#3A454F" opacity=".55"/><circle cx="318" cy="420" r="2" fill="#3A454F" opacity=".55"/><circle cx="402" cy="413" r="2" fill="#3A454F" opacity=".55"/><circle cx="486" cy="419" r="2" fill="#3A454F" opacity=".55"/><circle cx="566" cy="414" r="2" fill="#3A454F" opacity=".55"/><circle cx="638" cy="420" r="2" fill="#3A454F" opacity=".55"/><circle cx="356" cy="423" r="2" fill="#3A454F" opacity=".55"/><circle cx="524" cy="424" r="2" fill="#3A454F" opacity=".55"/>
+</g>
+<g id="conveyor">
+  <rect x="204" y="372" width="472" height="18" rx="9" fill="#2A333C"/>
+  <circle cx="232" cy="381" r="5" fill="#12171C"/><circle cx="268" cy="381" r="5" fill="#12171C"/><circle cx="304" cy="381" r="5" fill="#12171C"/><circle cx="340" cy="381" r="5" fill="#12171C"/><circle cx="376" cy="381" r="5" fill="#12171C"/><circle cx="412" cy="381" r="5" fill="#12171C"/><circle cx="448" cy="381" r="5" fill="#12171C"/><circle cx="484" cy="381" r="5" fill="#12171C"/><circle cx="520" cy="381" r="5" fill="#12171C"/><circle cx="556" cy="381" r="5" fill="#12171C"/><circle cx="592" cy="381" r="5" fill="#12171C"/><circle cx="628" cy="381" r="5" fill="#12171C"/><circle cx="664" cy="381" r="5" fill="#12171C"/>
+  <path d="M640 381 l-11 -6 v12 Z" fill="#34D59A" opacity=".85"/>
+</g>
+<g id="gate">
+  <rect x="322" y="166" width="27" height="210" rx="11" fill="#232B33"/>
+  <rect x="531" y="166" width="27" height="210" rx="11" fill="#232B33"/>
+  <rect x="308" y="136" width="264" height="38" rx="19" fill="#232B33"/>
+  <circle cx="340" cy="155" r="5" fill="#34D59A"/>
+  <circle cx="360" cy="155" r="5" fill="#3A454F"/>
+  <circle cx="540" cy="155" r="5" fill="#F5B544"/>
+  <rect x="414" y="174" width="52" height="17" rx="8.5" fill="#1E252C"/>
+  <circle cx="440" cy="182" r="5.5" fill="#34D59A"/>
+  
+</g>
+<g id="scan-beam">
+  <polygon points="424,191 456,191 508,372 372,372" fill="#34D59A" opacity=".10"/>
+  <path d="M424 191 L372 372 M456 191 L508 372" stroke="#34D59A"
+    stroke-width="2" opacity=".35" stroke-dasharray="5 7"/>
+</g>
+<g id="package">
+  <g stroke="#1B2128" stroke-width="2" stroke-linejoin="round">
+    <polygon points="440,260 494,287 440,314 386,287" fill="#9AA6B2"/>
+    <polygon points="386,287 440,314 440,370 386,343" fill="#4A545F"/>
+    <polygon points="440,314 494,287 494,343 440,370" fill="#333C45"/>
+  </g>
+  <path d="M440 260 V314 V370" fill="none" stroke="#34D59A" stroke-width="9" opacity=".9"/>
+  <polygon points="454,324 480,311 480,333 454,346" fill="#E8EEF2" opacity=".92"/>
+  <path d="M459 329 L475 321 M459 337 L475 329" stroke="#3A454F" stroke-width="3" stroke-linecap="round"/>
+  <line x1="368" y1="322" x2="512" y2="322" stroke="#34D59A" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="368" cy="322" r="5" fill="#34D59A"/>
+  <circle cx="512" cy="322" r="5" fill="#34D59A"/>
+</g>
+<g id="barrier"><rect x="344" y="296" width="192" height="20" rx="10" fill="#F5B544"/><clipPath id="barrier-clip"><rect x="344" y="296" width="192" height="20" rx="10"/></clipPath><g clip-path="url(#barrier-clip)"><path d="M356 316 l14 -20 h16 l-14 20 Z" fill="#050607" opacity=".85"/><path d="M400 316 l14 -20 h16 l-14 20 Z" fill="#050607" opacity=".85"/><path d="M444 316 l14 -20 h16 l-14 20 Z" fill="#050607" opacity=".85"/><path d="M488 316 l14 -20 h16 l-14 20 Z" fill="#050607" opacity=".85"/></g></g>
+<g id="character">
+  <line x1="248" y1="240" x2="248" y2="216" stroke="#3A454F" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="248" cy="208" r="7" fill="#F5B544"/>
+  <rect x="200" y="262" width="14" height="30" rx="7" fill="#1E252C"/>
+  <rect x="282" y="262" width="14" height="30" rx="7" fill="#1E252C"/>
+  <rect x="208" y="236" width="80" height="66" rx="27" fill="#2B333B"/>
+  <rect x="220" y="248" width="56" height="42" rx="17" fill="#0B1512"/>
+  <circle cx="248" cy="269" r="10" fill="#34D59A"/>
+  <circle cx="252" cy="265" r="3.2" fill="#FFFFFF"/>
+  <path d="M224 302 H272 L280 362 H216 Z" fill="#1E252C"/>
+  <circle cx="248" cy="326" r="6" fill="#34D59A"/>
+  <rect x="232" y="342" width="32" height="7" rx="3.5" fill="#2A333C"/>
+  <path d="M220 314 C 204 330, 200 344, 202 358" fill="none" stroke="#2B333B"
+    stroke-width="14" stroke-linecap="round"/>
+  <path d="M274 314 C 296 306, 308 298, 320 290" fill="none" stroke="#2B333B"
+    stroke-width="14" stroke-linecap="round"/>
+  <line x1="320" y1="290" x2="346" y2="278" stroke="#3A454F" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="350" cy="276" r="5" fill="#34D59A"/>
+  <path d="M362 264 a20 20 0 0 1 8 20 M374 254 a34 34 0 0 1 13 34" fill="none"
+    stroke="#34D59A" stroke-width="3.5" stroke-linecap="round" opacity=".75"/>
+  <rect x="228" y="362" width="13" height="30" rx="6" fill="#1E252C"/>
+  <rect x="256" y="362" width="13" height="30" rx="6" fill="#1E252C"/>
+  <rect x="218" y="390" width="30" height="11" rx="5.5" fill="#2B333B"/>
+  <rect x="248" y="390" width="30" height="11" rx="5.5" fill="#2B333B"/>
+</g>
+<g id="info-card">
+  <rect x="620" y="82" width="172" height="116" rx="16" fill="#10161B"
+    stroke="#26303A" stroke-width="2"/>
+  <circle cx="644" cy="106" r="5" fill="#34D59A"/>
+  <rect x="658" y="101" width="62" height="10" rx="5" fill="#3A454F"/>
+  <circle cx="644" cy="128" r="8" fill="#34D59A" opacity=".18"/><path d="M640 128 l3 3 l5 -6" fill="none" stroke="#34D59A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="660" y="124" width="84" height="8" rx="4" fill="#2A333C"/><circle cx="644" cy="152" r="8" fill="#F5B544" opacity=".2"/><path d="M641 149 l6 6 M647 149 l-6 6" stroke="#F5B544" stroke-width="2.4" stroke-linecap="round"/><rect x="660" y="148" width="64" height="8" rx="4" fill="#2A333C"/><circle cx="644" cy="176" r="4" fill="#F5B544"/><rect x="660" y="172" width="74" height="8" rx="4" fill="#2A333C"/>
+</g>
+<g id="badge">
+  <circle cx="672" cy="322" r="24" fill="#0D221A" stroke="#F5B544" stroke-width="3"/>
+  <path d="M663 313 l18 18 M681 313 l-18 18" stroke="#F5B544" stroke-width="5" stroke-linecap="round"/>
+</g>
+</svg>

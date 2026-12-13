@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Business brief for spot illustration",
+  "type": "object",
+  "required": ["business", "what", "audience", "feeling", "motif",
+               "objects_only_this_business_has", "exclusions", "slots", "palettes"],
+  "properties": {
+    "business": {"type": "string"},
+    "what": {"type": "string", "description": "One sentence, plain words"},
+    "audience": {"type": "string"},
+    "feeling": {"type": "array", "items": {"type": "string"}, "minItems": 2, "maxItems": 4},
+    "motif": {"type": "string", "description": "Owned visual motif, e.g. checkpoint gate + proof card"},
+    "objects_only_this_business_has": {"type": "array", "items": {"type": "string"}, "minItems": 2},
+    "exclusions": {"type": "array", "items": {"type": "string"}},
+    "slots": {"type": "array", "items": {"type": "string"}},
+    "palettes": {
+      "type": "object",
+      "required": ["dark", "light"],
+      "description": "Palette ROLES -> hex. Parts reference roles only. Required roles per blueprint are enforced by core/compose.py REQUIRED_ROLES.",
+      "additionalProperties": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"}}
+    }
+  }
+}

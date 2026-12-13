@@ -1,0 +1,79 @@
+{
+  "audience": "freelancers and small agencies selling websites to local shops",
+  "business": "LocalCraft",
+  "exclusions": [
+    "no copied mascots",
+    "no cold corporate blue-grey"
+  ],
+  "feeling": [
+    "neighbourly",
+    "resourceful",
+    "assured"
+  ],
+  "motif": "striped-awning storefront + map pin + chat bubble + website card",
+  "objects_only_this_business_has": [
+    "shop awning",
+    "map rank pin",
+    "WhatsApp-style chat bubble",
+    "demo website preview"
+  ],
+  "palettes": {
+    "dark": {
+      "accent": "#2FD68F",
+      "amber": "#FBBF24",
+      "awning_alt": "#F3E3CB",
+      "bg": "#171208",
+      "card": "#211A10",
+      "card_stroke": "#45351D",
+      "door": "#0B0F16",
+      "glow": "#2E2110",
+      "ground": "#211910",
+      "hair": "#0B0F16",
+      "line": "#A98A5F",
+      "line_soft": "#57452A",
+      "pants": "#E8DCC8",
+      "plant": "#2FBF71",
+      "pot": "#C96F4A",
+      "roof": "#0B0F16",
+      "shirt": "#0E9F6E",
+      "silhouette": "#2A2013",
+      "skin": "#B07A4F",
+      "star": "#8A7355",
+      "tray": "#33271A",
+      "wall": "#3A2E1E",
+      "window_glow": "#FFC766"
+    },
+    "light": {
+      "accent": "#0B7A55",
+      "amber": "#F59E0B",
+      "awning_alt": "#FFE1B3",
+      "bg": "#FFF6E9",
+      "card": "#FFFFFF",
+      "card_stroke": "#E8D5B8",
+      "door": "#0F172A",
+      "glow": "#FFE8C7",
+      "ground": "#F1DFC4",
+      "hair": "#1F2937",
+      "line": "#B08968",
+      "line_soft": "#E5D3B3",
+      "pants": "#0F172A",
+      "plant": "#159947",
+      "pot": "#C96F4A",
+      "roof": "#0F172A",
+      "shirt": "#0E9F6E",
+      "silhouette": "#F3E3CB",
+      "skin": "#B07A4F",
+      "star": "#D9B98A",
+      "tray": "#E7CFA8",
+      "wall": "#FFFFFF",
+      "window_glow": "#FFD98A"
+    }
+  },
+  "slots": [
+    "empty state",
+    "first shop found",
+    "website generated",
+    "onboarding"
+  ],
+  "what": "One-time-price tool for freelancers in India: finds local businesses invisible online, auto-generates a demo website, writes the WhatsApp pitch"
+}
