@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this harness, please cite it as below."
+title: "Vector Illustration Harness"
+abstract: >-
+  Business-specific vector spot illustrations for AI agents: brief,
+  metaphor, parametric parts, clean SVG, verify gates. Parametric
+  composition from a tested parts library instead of freehand path
+  generation or AI-raster auto-trace.
+type: software
+authors:
+  - family-names: "Tiwari"
+    given-names: "Anuj Kumar"
+    affiliation: "Ciago Technologies"
+    email: "anuj@ciagotech.com"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/AnujTiwari-SRE/vector-illustration-harness"
+keywords:
+  - illustration
+  - svg
+  - design-system
+  - ai-agent
+  - spot-illustration
+  - harness
